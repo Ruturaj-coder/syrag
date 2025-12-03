@@ -1,0 +1,1714 @@
+[
+  {
+    "title": "Constitution of India",
+    "year": "1950",
+    "type": "Constitutional",
+    "summary": "Supreme law of India; contains Parts, Articles and Schedules governing structure of government, rights, duties and powers.",
+    "official_url": "https://legislative.gov.in/constitution-of-india",
+    "notes": "Articles ~395; 22 Parts; 12 Schedules."
+  },
+  {
+    "title": "Indian Penal Code",
+    "year": "1860",
+    "type": "Criminal",
+    "summary": "Primary criminal code of India defining offenses and penalties.",
+    "official_url": "https://www.indiacode.nic.in/bitstream/123456789/1540/1/A1860-45.pdf",
+    "notes": "IPC contains sections defining offences including murder, theft, assault, etc."
+  },
+  {
+    "title": "Code of Criminal Procedure",
+    "year": "1973",
+    "type": "Criminal Procedure",
+    "summary": "Procedure for investigation, inquiry and trial of criminal cases.",
+    "official_url": "https://www.indiacode.nic.in/bitstream/123456789/15272/1/the_code_of_criminal_procedure%2C_1973.pdf",
+    "notes": ""
+  },
+  {
+    "title": "Code of Civil Procedure",
+    "year": "1908",
+    "type": "Civil Procedure",
+    "summary": "Procedure for civil suits and related proceedings.",
+    "official_url": "https://www.indiacode.nic.in/bitstream/123456789/13813/1/the_code_of_civil_procedure%2C_1908.pdf",
+    "notes": ""
+  },
+  {
+    "title": "Indian Evidence Act",
+    "year": "1872",
+    "type": "Evidence",
+    "summary": "Rules of evidence admissible in courts of law in India.",
+    "official_url": "https://www.indiacode.nic.in/bitstream/123456789/15351/1/iea_1872.pdf",
+    "notes": ""
+  },
+  {
+    "title": "Indian Contract Act",
+    "year": "1872",
+    "type": "Civil",
+    "summary": "Governs contracts, obligations, breach and remedies.",
+    "official_url": "https://www.indiacode.nic.in/bitstream/123456789/2187/2/A187209.pdf",
+    "notes": ""
+  },
+  {
+    "title": "Transfer of Property Act",
+    "year": "1882",
+    "type": "Property",
+    "summary": "Law relating to transfer of property in India.",
+    "official_url": "https://www.indiacode.nic.in/handle/123456789/1693",
+    "notes": ""
+  },
+  {
+    "title": "Specific Relief Act",
+    "year": "1963",
+    "type": "Civil Remedies",
+    "summary": "Remedies for enforcement of individual civil rights, specific performance etc.",
+    "official_url": "https://www.indiacode.nic.in/handle/123456789/1713",
+    "notes": ""
+  },
+  {
+    "title": "Limitation Act",
+    "year": "1963",
+    "type": "Civil",
+    "summary": "Prescribes time limits for filing suits and claims.",
+    "official_url": "https://www.indiacode.nic.in/handle/123456789/1716",
+    "notes": ""
+  },
+  {
+    "title": "Companies Act",
+    "year": "2013",
+    "type": "Corporate",
+    "summary": "Regulates incorporation, functioning and governance of companies in India.",
+    "official_url": "https://www.indiacode.nic.in/bitstream/123456789/2114/5/A2013-18.pdf",
+    "notes": ""
+  },
+  {
+    "title": "Income-tax Act",
+    "year": "1961",
+    "type": "Tax",
+    "summary": "Law governing income taxation in India.",
+    "official_url": "https://www.indiacode.nic.in/handle/123456789/1653",
+    "notes": ""
+  },
+  {
+    "title": "Goods and Services Tax Act (Central) (CGST)",
+    "year": "2017",
+    "type": "Tax (Indirect)",
+    "summary": "Framework for GST in India (central component).",
+    "official_url": "https://www.indiacode.nic.in/handle/123456789/2877",
+    "notes": ""
+  },
+  {
+    "title": "Information Technology Act",
+    "year": "2000",
+    "type": "Cyber/IT",
+    "summary": "Legal recognition for electronic records and digital signatures; cyber offences.",
+    "official_url": "https://www.indiacode.nic.in/bitstream/123456789/13116/1/it_act_2000_updated.pdf",
+    "notes": ""
+  },
+  {
+    "title": "Prevention of Money Laundering Act",
+    "year": "2002",
+    "type": "Financial Crime",
+    "summary": "Law to prevent money-laundering and confiscation of property derived from such offenses.",
+    "official_url": "https://www.indiacode.nic.in/bitstream/123456789/15402/1/moneylaunderingact2002.pdf",
+    "notes": ""
+  },
+  {
+    "title": "POCSO Act (Protection of Children from Sexual Offences)",
+    "year": "2012",
+    "type": "Special (Child Protection)",
+    "summary": "Protects children from sexual offences and provides for special courts.",
+    "official_url": "https://www.indiacode.nic.in/bitstream/123456789/2079/1/AA2012-32.pdf",
+    "notes": ""
+  },
+  {
+    "title": "Prevention of Corruption Act",
+    "year": "1988",
+    "type": "Corruption",
+    "summary": "Defines offences and penalties for public servants & corruption.",
+    "official_url": "https://www.indiacode.nic.in/handle/123456789/1732",
+    "notes": ""
+  },
+  {
+    "title": "Negotiable Instruments Act",
+    "year": "1881",
+    "type": "Commercial",
+    "summary": "Law dealing with negotiable instruments like promissory notes, bills of exchange and cheques.",
+    "official_url": "https://www.indiacode.nic.in/handle/123456789/1705",
+    "notes": ""
+  },
+  {
+    "title": "Consumer Protection Act",
+    "year": "2019",
+    "type": "Consumer",
+    "summary": "Provides consumer rights, complaints redressal mechanism and penalties.",
+    "official_url": "https://www.indiacode.nic.in/handle/123456789/2292",
+    "notes": ""
+  },
+  {
+    "title": "Narcotic Drugs and Psychotropic Substances Act (NDPS)",
+    "year": "1985",
+    "type": "Drug Law",
+    "summary": "Regulates control and distribution of narcotic drugs and psychotropic substances.",
+    "official_url": "https://www.indiacode.nic.in/handle/123456789/1709",
+    "notes": ""
+  },
+  {
+    "title": "Juvenile Justice Act",
+    "year": "2015",
+    "type": "Child Welfare/Criminal",
+    "summary": "Law for care, protection and rehabilitation of children in conflict with law and children in need of care and protection.",
+    "official_url": "https://www.indiacode.nic.in/handle/123456789/1690",
+    "notes": ""
+  },
+  {
+    "title": "Right to Information Act",
+    "year": "2005",
+    "type": "Transparency",
+    "summary": "Provides right to access information under the control of public authorities.",
+    "official_url": "https://www.indiacode.nic.in/handle/123456789/1699",
+    "notes": ""
+  },
+  {
+    "title": "Hindu Marriage Act",
+    "year": "1955",
+    "type": "Family Law",
+    "summary": "Governs marriage, divorce and related matters for Hindus.",
+    "official_url": "https://www.indiacode.nic.in/handle/123456789/1698",
+    "notes": ""
+  },
+  {
+    "title": "Muslim Personal Law (Shariat) Application Act",
+    "year": "1937",
+    "type": "Personal Law",
+    "summary": "Applies Muslim personal law to questions regarding intestate succession, marriage, etc.",
+    "official_url": "https://www.indiacode.nic.in/handle/123456789/1700",
+    "notes": ""
+  },
+  {
+    "title": "Environmental Protection Act",
+    "year": "1986",
+    "type": "Environmental",
+    "summary": "Provides for protection and improvement of environment.",
+    "official_url": "https://www.indiacode.nic.in/handle/123456789/1706",
+    "notes": ""
+  },
+  {
+    "title": "Right to Fair Compensation and Transparency in Land Acquisition Act",
+    "year": "2013",
+    "type": "Land Acquisition",
+    "summary": "Regulates land acquisition, rehabilitation and resettlement.",
+    "official_url": "https://www.indiacode.nic.in/handle/123456789/2113",
+    "notes": ""
+  },
+  {
+    "title": "Arbitration and Conciliation Act",
+    "year": "1996",
+    "type": "Dispute Resolution",
+    "summary": "Governs domestic and international arbitration, conciliation proceedings, enforcement of arbitral awards, and alternative dispute resolution mechanisms in India.",
+    "official_url": "https://www.indiacode.nic.in/handle/123456789/1978",
+    "notes": "Based on UNCITRAL Model Law; amended in 2015, 2019, 2021 to promote institutional arbitration and speedy dispute resolution."
+  },
+  {
+    "title": "Industrial Disputes Act",
+    "year": "1947",
+    "type": "Labour",
+    "summary": "Provides mechanism for investigation and settlement of industrial disputes, regulation of layoffs, retrenchment, closure of undertakings, and conditions of service.",
+    "official_url": "https://www.indiacode.nic.in/handle/123456789/1675",
+    "notes": "Covers strikes, lockouts, standing orders, works committees, and industrial tribunals."
+  },
+  {
+    "title": "Trade Unions Act",
+    "year": "1926",
+    "type": "Labour",
+    "summary": "Provides for registration of trade unions, rights and liabilities of registered trade unions, and protects members from civil and criminal liability in trade disputes.",
+    "official_url": "https://www.indiacode.nic.in/handle/123456789/2456",
+    "notes": "Defines trade union, registration process, and immunity for legitimate trade union activities."
+  },
+  {
+    "title": "Payment of Wages Act",
+    "year": "1936",
+    "type": "Labour",
+    "summary": "Regulates payment of wages to employed persons, fixes wage periods, prohibits unauthorized deductions, and provides for timely payment.",
+    "official_url": "https://www.indiacode.nic.in/handle/123456789/1677",
+    "notes": "Applies to persons employed in factories, railways, and other specified establishments."
+  },
+  {
+    "title": "Minimum Wages Act",
+    "year": "1948",
+    "type": "Labour",
+    "summary": "Provides for fixation of minimum rates of wages in scheduled employments, revision procedures, and enforcement mechanisms.",
+    "official_url": "https://www.indiacode.nic.in/handle/123456789/1676",
+    "notes": "Empowers central and state governments to fix minimum wages; revised periodically."
+  },
+  {
+    "title": "Employees' Provident Funds and Miscellaneous Provisions Act",
+    "year": "1952",
+    "type": "Labour/Social Security",
+    "summary": "Establishes provident fund, pension fund, and deposit-linked insurance schemes for employees in factories and establishments.",
+    "official_url": "https://www.indiacode.nic.in/handle/123456789/1678",
+    "notes": "Managed by EPFO; mandatory for establishments with 20+ employees."
+  },
+  {
+    "title": "Employees' State Insurance Act",
+    "year": "1948",
+    "type": "Labour/Social Security",
+    "summary": "Provides for health insurance, medical benefits, sickness benefits, maternity benefits, disablement benefits, and dependents' benefits to employees.",
+    "official_url": "https://www.indiacode.nic.in/handle/123456789/1679",
+    "notes": "Administered by ESIC; covers employees in factories and establishments."
+  },
+  {
+    "title": "Maternity Benefit Act",
+    "year": "1961",
+    "type": "Labour/Women",
+    "summary": "Regulates employment of women before and after childbirth, provides maternity leave, nursing breaks, and prohibits dismissal during maternity period.",
+    "official_url": "https://www.indiacode.nic.in/handle/123456789/1680",
+    "notes": "Amended in 2017 to increase maternity leave from 12 to 26 weeks."
+  },
+  {
+    "title": "Payment of Bonus Act",
+    "year": "1965",
+    "type": "Labour",
+    "summary": "Provides for payment of annual bonus to employees based on profits or productivity in establishments employing 20 or more persons.",
+    "official_url": "https://www.indiacode.nic.in/handle/123456789/1681",
+    "notes": "Minimum bonus: 8.33%; Maximum bonus: 20% of salary."
+  },
+  {
+    "title": "Sexual Harassment of Women at Workplace (Prevention, Prohibition and Redressal) Act",
+    "year": "2013",
+    "type": "Women's Rights/Labour",
+    "summary": "Provides protection against sexual harassment at workplace, constitution of Internal Complaints Committee, inquiry mechanism, and penalties.",
+    "official_url": "https://www.indiacode.nic.in/handle/123456789/2082",
+    "notes": "Commonly known as POSH Act; mandatory for all workplaces."
+  },
+  {
+    "title": "Insolvency and Bankruptcy Code",
+    "year": "2016",
+    "type": "Corporate/Insolvency",
+    "summary": "Consolidates laws relating to insolvency resolution of corporate persons, partnership firms, and individuals in time-bound manner; establishes NCLT and NCLAT.",
+    "official_url": "https://www.indiacode.nic.in/handle/123456789/2155",
+    "notes": "IBC revolutionized insolvency regime in India; provides for CIRP, liquidation, voluntary liquidation."
+  },
+  {
+    "title": "Competition Act",
+    "year": "2002",
+    "type": "Corporate/Competition",
+    "summary": "Prevents practices having adverse effect on competition, promotes and sustains competition, protects consumer interests, and regulates anti-competitive agreements and abuse of dominant position.",
+    "official_url": "https://www.indiacode.nic.in/handle/123456789/1885",
+    "notes": "Establishes Competition Commission of India (CCI); covers mergers, acquisitions, and cartelization."
+  },
+  {
+    "title": "Securities and Exchange Board of India Act",
+    "year": "1992",
+    "type": "Securities/Financial",
+    "summary": "Establishes SEBI to protect interests of investors in securities, regulate securities market, and promote its development.",
+    "official_url": "https://www.indiacode.nic.in/handle/123456789/1740",
+    "notes": "SEBI regulates stock exchanges, mutual funds, merchant bankers, and securities trading."
+  },
+  {
+    "title": "Banking Regulation Act",
+    "year": "1949",
+    "type": "Banking/Financial",
+    "summary": "Regulates banking companies in India, licensing, management, operations, winding up, and provides powers to RBI for supervision.",
+    "official_url": "https://www.indiacode.nic.in/handle/123456789/1735",
+    "notes": "Amended multiple times; recent amendments strengthen RBI's resolution powers."
+  },
+  {
+    "title": "Reserve Bank of India Act",
+    "year": "1934",
+    "type": "Banking/Central Bank",
+    "summary": "Establishes Reserve Bank of India, defines its constitution, powers, functions including monetary policy, currency management, and banking regulation.",
+    "official_url": "https://www.indiacode.nic.in/handle/123456789/1736",
+    "notes": "RBI is the central bank; manages monetary policy, foreign exchange, and payment systems."
+  },
+  {
+    "title": "Foreign Exchange Management Act (FEMA)",
+    "year": "1999",
+    "type": "Foreign Exchange",
+    "summary": "Facilitates external trade and payments, promotes orderly development and maintenance of foreign exchange market in India.",
+    "official_url": "https://www.indiacode.nic.in/handle/123456789/1738",
+    "notes": "Replaced FERA 1973; civil offences instead of criminal; regulates FDI, ECB, ODI."
+  },
+  {
+    "title": "Customs Act",
+    "year": "1962",
+    "type": "Tax/Customs",
+    "summary": "Regulates import and export of goods, levy and collection of customs duties, prohibition of smuggling, and customs procedures.",
+    "official_url": "https://www.indiacode.nic.in/handle/123456789/1654",
+    "notes": "Covers customs valuation, baggage rules, warehousing, and offences under customs law."
+  },
+  {
+    "title": "Black Money (Undisclosed Foreign Income and Assets) and Imposition of Tax Act",
+    "year": "2015",
+    "type": "Tax",
+    "summary": "Provides for taxation of undisclosed foreign income and assets, stringent penalties, and prosecution for wilful tax evasion.",
+    "official_url": "https://www.indiacode.nic.in/handle/123456789/2137",
+    "notes": "Tax rate of 30% plus penalty; imprisonment for serious offences."
+  },
+  {
+    "title": "Benami Transactions (Prohibition) Act",
+    "year": "1988",
+    "type": "Property/Financial Crime",
+    "summary": "Prohibits benami transactions, provides for confiscation of benami property, and penalizes persons entering into benami transactions.",
+    "official_url": "https://www.indiacode.nic.in/handle/123456789/2028",
+    "notes": "Amended in 2016; establishes adjudicating authorities and appellate tribunals."
+  },
+  {
+    "title": "Real Estate (Regulation and Development) Act",
+    "year": "2016",
+    "type": "Real Estate",
+    "summary": "Establishes Real Estate Regulatory Authority in states, protects homebuyers, regulates real estate sector, ensures transparency and timely project completion.",
+    "official_url": "https://www.indiacode.nic.in/handle/123456789/2156",
+    "notes": "RERA mandates registration of projects, disclosure requirements, and buyer protection mechanisms."
+  },
+  {
+    "title": "Trade Marks Act",
+    "year": "1999",
+    "type": "Intellectual Property",
+    "summary": "Provides for registration and protection of trademarks, prevents unauthorized use, and establishes remedies for infringement.",
+    "official_url": "https://www.indiacode.nic.in/handle/123456789/1986",
+    "notes": "Administered by Controller General of Patents, Designs and Trade Marks; valid for 10 years, renewable."
+  },
+  {
+    "title": "Patents Act",
+    "year": "1970",
+    "type": "Intellectual Property",
+    "summary": "Governs grant of patents for inventions, patentability criteria, rights of patentees, compulsory licensing, and infringement remedies.",
+    "official_url": "https://www.indiacode.nic.in/handle/123456789/1663",
+    "notes": "Amended in 2005 to comply with TRIPS; patent term is 20 years from filing date."
+  },
+  {
+    "title": "Copyright Act",
+    "year": "1957",
+    "type": "Intellectual Property",
+    "summary": "Protects original literary, dramatic, musical, artistic works, cinematograph films, and sound recordings; defines rights, term of protection, and infringement.",
+    "official_url": "https://www.indiacode.nic.in/handle/123456789/1367",
+    "notes": "Copyright subsists for life of author plus 60 years; fair use and exceptions provided."
+  },
+  {
+    "title": "Designs Act",
+    "year": "2000",
+    "type": "Intellectual Property",
+    "summary": "Provides for registration and protection of new or original designs applied to articles, prevents piracy, and establishes remedies for infringement.",
+    "official_url": "https://www.indiacode.nic.in/handle/123456789/1984",
+    "notes": "Design protection for 15 years; covers shape, configuration, pattern, ornamentation."
+  },
+  {
+    "title": "Geographical Indications of Goods (Registration and Protection) Act",
+    "year": "1999",
+    "type": "Intellectual Property",
+    "summary": "Provides for registration and protection of geographical indications relating to goods, prevents unauthorized use of registered GIs.",
+    "official_url": "https://www.indiacode.nic.in/handle/123456789/1987",
+    "notes": "Examples: Darjeeling Tea, Basmati Rice, Kanjeevaram Silk, Mysore Silk."
+  },
+  {
+    "title": "Motor Vehicles Act",
+    "year": "1988",
+    "type": "Transport",
+    "summary": "Regulates registration and licensing of motor vehicles and drivers, traffic rules, road safety, insurance, liability for accidents, and offences.",
+    "official_url": "https://www.indiacode.nic.in/handle/123456789/1728",
+    "notes": "Amended in 2019 with stricter penalties; covers third-party insurance, hit-and-run compensation."
+  },
+  {
+    "title": "Food Safety and Standards Act",
+    "year": "2006",
+    "type": "Health/Consumer Protection",
+    "summary": "Establishes Food Safety and Standards Authority of India (FSSAI), regulates manufacture, storage, distribution, sale of food, and ensures food safety standards.",
+    "official_url": "https://www.indiacode.nic.in/handle/123456789/1700",
+    "notes": "Consolidated previous food laws; FSSAI licensing mandatory for food businesses."
+  },
+  {
+    "title": "Drugs and Cosmetics Act",
+    "year": "1940",
+    "type": "Health/Pharmaceuticals",
+    "summary": "Regulates import, manufacture, distribution, and sale of drugs and cosmetics, ensures drug quality, safety, and efficacy standards.",
+    "official_url": "https://www.indiacode.nic.in/handle/123456789/1674",
+    "notes": "Administered by Central Drugs Standard Control Organization (CDSCO)."
+  },
+  {
+    "title": "Medical Termination of Pregnancy Act",
+    "year": "1971",
+    "type": "Health/Women",
+    "summary": "Provides for termination of certain pregnancies by registered medical practitioners, conditions, and consent requirements.",
+    "official_url": "https://www.indiacode.nic.in/handle/123456789/1664",
+    "notes": "Amended in 2021; permits abortion up to 24 weeks in special categories."
+  },
+  {
+    "title": "Mental Healthcare Act",
+    "year": "2017",
+    "type": "Health/Mental Health",
+    "summary": "Provides for mental healthcare, treatment services, protects rights of persons with mental illness, advance directives, and prohibits discrimination.",
+    "official_url": "https://www.indiacode.nic.in/handle/123456789/4943",
+    "notes": "Decriminalizes suicide attempt; emphasizes right to access mental healthcare."
+  },
+  {
+    "title": "Pre-Conception and Pre-Natal Diagnostic Techniques Act",
+    "year": "1994",
+    "type": "Health/Women",
+    "summary": "Prohibits sex selection before or after conception, regulates use of prenatal diagnostic techniques to prevent female foeticide.",
+    "official_url": "https://www.indiacode.nic.in/handle/123456789/1772",
+    "notes": "Commonly known as PCPNDT Act; stringent penalties for violations."
+  },
+  {
+    "title": "Transplantation of Human Organs and Tissues Act",
+    "year": "1994",
+    "type": "Health/Medical",
+    "summary": "Regulates removal, storage, and transplantation of human organs and tissues for therapeutic purposes, prevents commercial dealings.",
+    "official_url": "https://www.indiacode.nic.in/handle/123456789/1773",
+    "notes": "Amended in 2011 to expand scope; regulates organ donation and transplantation."
+  },
+  {
+    "title": "Cinematograph Act",
+    "year": "1952",
+    "type": "Media/Entertainment",
+    "summary": "Provides for certification of cinematograph films for exhibition, establishes Central Board of Film Certification (CBFC), and regulates film censorship.",
+    "official_url": "https://www.indiacode.nic.in/handle/123456789/1692",
+    "notes": "Films certified as U, UA, A, S; CBFC can order cuts or refuse certification."
+  },
+  {
+    "title": "Cable Television Networks (Regulation) Act",
+    "year": "1995",
+    "type": "Media/Broadcasting",
+    "summary": "Regulates operation of cable television networks, provides for registration, programme and advertisement codes, and prohibits unauthorized transmission.",
+    "official_url": "https://www.indiacode.nic.in/handle/123456789/1778",
+    "notes": "Ministry of Information & Broadcasting regulates cable operators and content."
+  },
+  {
+    "title": "Official Secrets Act",
+    "year": "1923",
+    "type": "Security/Secrecy",
+    "summary": "Protects official secrets, prohibits espionage, unauthorized communication of information prejudicial to state safety, and prescribes penalties.",
+    "official_url": "https://www.indiacode.nic.in/handle/123456789/2434",
+    "notes": "Inherited from colonial era; controversial for restricting information access."
+  },
+  {
+    "title": "Unlawful Activities (Prevention) Act",
+    "year": "1967",
+    "type": "Security/Anti-Terrorism",
+    "summary": "Provides for prevention of unlawful activities, associations threatening territorial integrity, declares terrorist organizations, and prescribes stringent penalties.",
+    "official_url": "https://www.indiacode.nic.in/handle/123456789/1661",
+    "notes": "Commonly known as UAPA; amended multiple times to strengthen anti-terror provisions."
+  },
+  {
+    "title": "Arms Act",
+    "year": "1959",
+    "type": "Security/Arms",
+    "summary": "Regulates acquisition, possession, manufacture, sale, import, export, and transport of arms and ammunition, and provides licensing mechanism.",
+    "official_url": "https://www.indiacode.nic.in/handle/123456789/1652",
+    "notes": "Strict licensing regime; illegal possession punishable with imprisonment."
+  },
+  {
+    "title": "Explosives Act",
+    "year": "1884",
+    "type": "Security/Explosives",
+    "summary": "Regulates manufacture, possession, use, sale, transport, import, and export of explosives, fireworks, and dangerous substances.",
+    "official_url": "https://www.indiacode.nic.in/handle/123456789/2330",
+    "notes": "Licensing by Chief Controller of Explosives; safety standards for storage and handling."
+  },
+  {
+    "title": "Scheduled Castes and Scheduled Tribes (Prevention of Atrocities) Act",
+    "year": "1989",
+    "type": "Social Justice",
+    "summary": "Prevents atrocities against members of Scheduled Castes and Scheduled Tribes, provides special courts, relief, and stringent penalties.",
+    "official_url": "https://www.indiacode.nic.in/handle/123456789/1733",
+    "notes": "Commonly known as SC/ST Act or Atrocities Act; amended in 2015 and 2018."
+  },
+  {
+    "title": "Protection of Civil Rights Act",
+    "year": "1955",
+    "type": "Social Justice",
+    "summary": "Provides punishment for practice of untouchability, enforces civil rights, and prevents disabilities arising from untouchability.",
+    "official_url": "https://www.indiacode.nic.in/handle/123456789/1697",
+    "notes": "Originally Untouchability (Offences) Act 1955; renamed in 1976."
+  },
+  {
+    "title": "Rights of Persons with Disabilities Act",
+    "year": "2016",
+    "type": "Social Justice/Disability Rights",
+    "summary": "Protects rights and entitlements of persons with disabilities, ensures equality, non-discrimination, accessibility, and reservation in education and employment.",
+    "official_url": "https://www.indiacode.nic.in/handle/123456789/2172",
+    "notes": "Replaces PWD Act 1995; recognizes 21 types of disabilities; provides for 4% reservation."
+  },
+  {
+    "title": "Maintenance and Welfare of Parents and Senior Citizens Act",
+    "year": "2007",
+    "type": "Social Welfare",
+    "summary": "Provides for maintenance and welfare of parents and senior citizens, establishes tribunals for maintenance claims, and provides for old age homes.",
+    "official_url": "https://www.indiacode.nic.in/handle/123456789/1708",
+    "notes": "Children liable to maintain parents; maintenance tribunals for speedy relief."
+  },
+  {
+    "title": "Aadhaar (Targeted Delivery of Financial and Other Subsidies, Benefits and Services) Act",
+    "year": "2016",
+    "type": "Identity/Social Welfare",
+    "summary": "Provides for unique identity number Aadhaar to residents, targeted delivery of subsidies and services, authentication mechanism, and protects privacy.",
+    "official_url": "https://www.indiacode.nic.in/handle/123456789/2357",
+    "notes": "Administered by UIDAI; Supreme Court upheld validity with restrictions in 2018."
+  },
+  {
+    "title": "Citizenship Act",
+    "year": "1955",
+    "type": "Constitutional/Citizenship",
+    "summary": "Provides for acquisition and determination of Indian citizenship by birth, descent, registration, naturalization, and incorporation of territory.",
+    "official_url": "https://www.indiacode.nic.in/handle/123456789/1685",
+    "notes": "Amended multiple times including controversial 2019 amendment (CAA)."
+  },
+  {
+    "title": "Passport Act",
+    "year": "1967",
+    "type": "Travel/Identity",
+    "summary": "Regulates issue of passports and travel documents, provides for types of passports, authorities, suspension, impounding, and offences.",
+    "official_url": "https://www.indiacode.nic.in/handle/123456789/1662",
+    "notes": "Administered by Ministry of External Affairs; passport required for international travel."
+  },
+  {
+    "title": "Foreigners Act",
+    "year": "1946",
+    "type": "Immigration",
+    "summary": "Regulates entry, presence, and departure of foreigners in India, provides powers to government for control and registration of foreigners.",
+    "official_url": "https://www.indiacode.nic.in/handle/123456789/2248",
+    "notes": "Visa requirements, registration, and restrictions on foreigners governed by this Act."
+  },
+  {
+    "title": "Representation of the People Act",
+    "year": "1951",
+    "type": "Electoral",
+    "summary": "Provides for conduct of elections to Parliament and State Legislatures, qualifications and disqualifications, election machinery, corrupt practices, and election disputes.",
+    "official_url": "https://www.indiacode.nic.in/handle/123456789/1686",
+    "notes": "Election Commission of India conducts elections; defines electoral offences and disputes."
+  },
+  {
+    "title": "Lokpal and Lokayuktas Act",
+    "year": "2013",
+    "type": "Anti-Corruption",
+    "summary": "Establishes Lokpal at Centre and Lokayuktas in States for inquiry into allegations of corruption against public functionaries including Prime Minister, Ministers, and MPs.",
+    "official_url": "https://www.indiacode.nic.in/handle/123456789/2115",
+    "notes": "Lokpal appointed in 2019; independent body for investigating corruption complaints."
+  },
+  {
+    "title": "Advocates Act",
+    "year": "1961",
+    "type": "Legal Profession",
+    "summary": "Regulates legal profession, provides for constitution of Bar Councils of India and State Bar Councils, enrolment of advocates, professional conduct, and disciplinary proceedings.",
+    "official_url": "https://www.indiacode.nic.in/handle/123456789/1653",
+    "notes": "Bar Council of India is apex regulatory body for legal profession; prescribes standards of professional conduct and etiquette."
+  },
+  {
+    "title": "Legal Services Authorities Act",
+    "year": "1987",
+    "type": "Legal Aid",
+    "summary": "Provides for free legal services to eligible persons, establishes National Legal Services Authority (NALSA), State and District Legal Services Authorities, and Lok Adalats.",
+    "official_url": "https://www.indiacode.nic.in/handle/123456789/1727",
+    "notes": "Free legal aid to women, children, SC/ST, disabled, victims of disasters, and persons with annual income below prescribed limit."
+  },
+  {
+    "title": "Protection of Women from Domestic Violence Act",
+    "year": "2005",
+    "type": "Women's Rights/Family",
+    "summary": "Provides protection to women from domestic violence, covers physical, sexual, verbal, emotional, and economic abuse, provides for protection orders, residence orders, and monetary relief.",
+    "official_url": "https://www.indiacode.nic.in/handle/123456789/1707",
+    "notes": "Applies to women in domestic relationships; Protection Officers and service providers assist victims."
+  },
+  {
+    "title": "Dowry Prohibition Act",
+    "year": "1961",
+    "type": "Women's Rights/Criminal",
+    "summary": "Prohibits giving or taking of dowry in connection with marriage, prescribes penalties for demanding, giving, or taking dowry.",
+    "official_url": "https://www.indiacode.nic.in/handle/123456789/1658",
+    "notes": "Section 304B IPC (dowry death) and Section 498A IPC (cruelty) complement this Act."
+  },
+  {
+    "title": "Immoral Traffic (Prevention) Act",
+    "year": "1956",
+    "type": "Criminal/Women's Rights",
+    "summary": "Provides for prevention and suppression of immoral traffic, penalizes living off earnings of prostitution, keeping brothels, and trafficking persons for commercial sexual exploitation.",
+    "official_url": "https://www.indiacode.nic.in/handle/123456789/1687",
+    "notes": "Commonly known as ITPA; previously known as SITA (Suppression of Immoral Traffic Act)."
+  },
+  {
+    "title": "Prohibition of Child Marriage Act",
+    "year": "2006",
+    "type": "Women's Rights/Child Protection",
+    "summary": "Prohibits solemnization of child marriages (below 18 for girls, 21 for boys), provides for voidable marriages, penalties, and appointment of Child Marriage Prohibition Officers.",
+    "official_url": "https://www.indiacode.nic.in/handle/123456789/1703",
+    "notes": "Replaced Child Marriage Restraint Act 1929; child can repudiate marriage on attaining majority."
+  },
+  {
+    "title": "Commission of Sati (Prevention) Act",
+    "year": "1987",
+    "type": "Women's Rights/Criminal",
+    "summary": "Prohibits practice of Sati (self-immolation or burning of widows), glorification of Sati, abetment of Sati, and prescribes stringent penalties including death penalty.",
+    "official_url": "https://www.indiacode.nic.in/handle/123456789/1726",
+    "notes": "Enacted after Roop Kanwar case in Rajasthan; Sati declared unlawful and punishable."
+  },
+  {
+    "title": "Hindu Succession Act",
+    "year": "1956",
+    "type": "Family Law/Property",
+    "summary": "Governs intestate succession among Hindus, provides for succession to property of Hindu males and females, coparcenary rights, and testamentary succession.",
+    "official_url": "https://www.indiacode.nic.in/handle/123456789/1688",
+    "notes": "Amended in 2005 to grant equal coparcenary rights to daughters; applies to Hindus, Buddhists, Jains, Sikhs."
+  },
+  {
+    "title": "Hindu Adoption and Maintenance Act",
+    "year": "1956",
+    "type": "Family Law",
+    "summary": "Provides for legal adoption of children by Hindus, conditions and effects of adoption, and maintenance of wife, children, and parents.",
+    "official_url": "https://www.indiacode.nic.in/handle/123456789/1689",
+    "notes": "Only Hindus can adopt under this Act; other religions follow Juvenile Justice Act or Guardians and Wards Act."
+  },
+  {
+    "title": "Hindu Minority and Guardianship Act",
+    "year": "1956",
+    "type": "Family Law",
+    "summary": "Defines minority, natural guardians, testamentary guardians, and welfare of minor in matters of guardianship among Hindus.",
+    "official_url": "https://www.indiacode.nic.in/handle/123456789/1691",
+    "notes": "Father is natural guardian of minor; welfare of child is paramount consideration."
+  },
+  {
+    "title": "Special Marriage Act",
+    "year": "1954",
+    "type": "Family Law",
+    "summary": "Provides for civil marriage and registration of marriages irrespective of religion, validates inter-faith marriages, and provides for divorce and nullity.",
+    "official_url": "https://www.indiacode.nic.in/handle/123456789/1694",
+    "notes": "Secular marriage law; no religious ceremonies required; 30-day notice period for objections."
+  },
+  {
+    "title": "Guardians and Wards Act",
+    "year": "1890",
+    "type": "Family Law",
+    "summary": "Provides for appointment and declaration of guardians of minors and their property, removal of guardians, and welfare of wards.",
+    "official_url": "https://www.indiacode.nic.in/handle/123456789/2340",
+    "notes": "Applies to all communities; covers custody disputes and guardianship matters."
+  },
+  {
+    "title": "Indian Divorce Act",
+    "year": "1869",
+    "type": "Family Law",
+    "summary": "Governs divorce, nullity, judicial separation, and restitution of conjugal rights among Christians in India.",
+    "official_url": "https://www.indiacode.nic.in/handle/123456789/2335",
+    "notes": "Grounds for divorce include adultery, cruelty, desertion, conversion; also covers maintenance and alimony."
+  },
+  {
+    "title": "Parsi Marriage and Divorce Act",
+    "year": "1936",
+    "type": "Family Law",
+    "summary": "Provides for solemnization and registration of Parsi marriages, grounds for divorce, nullity, judicial separation, and matrimonial reliefs.",
+    "official_url": "https://www.indiacode.nic.in/handle/123456789/2455",
+    "notes": "Applies to Parsis; separate personal law governing marriage and divorce."
+  },
+  {
+    "title": "Muslim Women (Protection of Rights on Divorce) Act",
+    "year": "1986",
+    "type": "Family Law/Women's Rights",
+    "summary": "Protects rights of Muslim women who have been divorced by their husbands, provides for maintenance during iddat period and reasonable provision.",
+    "official_url": "https://www.indiacode.nic.in/handle/123456789/1725",
+    "notes": "Enacted after Shah Bano case; controversial legislation balancing personal law and women's rights."
+  },
+  {
+    "title": "Wakf Act",
+    "year": "1995",
+    "type": "Religious/Property",
+    "summary": "Provides for administration and management of Wakf properties (properties dedicated for religious or charitable purposes by Muslims), establishes Wakf Boards.",
+    "official_url": "https://www.indiacode.nic.in/handle/123456789/1777",
+    "notes": "Central Wakf Council and State Wakf Boards regulate Wakf properties; survey and registration of Wakf properties."
+  },
+  {
+    "title": "Places of Worship (Special Provisions) Act",
+    "year": "1991",
+    "type": "Religious",
+    "summary": "Prohibits conversion of places of worship, maintains religious character of places of worship as on August 15, 1947, except Ram Janmabhoomi-Babri Masjid.",
+    "official_url": "https://www.indiacode.nic.in/handle/123456789/1754",
+    "notes": "Enacted to freeze status of religious places and prevent communal disputes."
+  },
+  {
+    "title": "National Green Tribunal Act",
+    "year": "2010",
+    "type": "Environmental",
+    "summary": "Establishes National Green Tribunal for effective and expeditious disposal of cases relating to environmental protection, conservation of forests and natural resources.",
+    "official_url": "https://www.indiacode.nic.in/handle/123456789/13365",
+    "notes": "NGT is specialized tribunal with judicial and expert members; appeals lie to Supreme Court."
+  },
+  {
+    "title": "Forest Conservation Act",
+    "year": "1980",
+    "type": "Environmental",
+    "summary": "Provides for conservation of forests, restricts de-reservation of forests and use of forest land for non-forest purposes without central government approval.",
+    "official_url": "https://www.indiacode.nic.in/handle/123456789/1711",
+    "notes": "Prior approval required for diversion of forest land; compensatory afforestation mandatory."
+  },
+  {
+    "title": "Wildlife Protection Act",
+    "year": "1972",
+    "type": "Environmental/Wildlife",
+    "summary": "Provides for protection of wild animals, birds, plants, establishment of national parks, sanctuaries, regulation of hunting, trade in wildlife products.",
+    "official_url": "https://www.indiacode.nic.in/handle/123456789/1665",
+    "notes": "Schedules I-VI classify protected species; Project Tiger, Project Elephant implemented under this Act."
+  },
+  {
+    "title": "Water (Prevention and Control of Pollution) Act",
+    "year": "1974",
+    "type": "Environmental",
+    "summary": "Provides for prevention and control of water pollution, establishes Central and State Pollution Control Boards, regulates discharge of pollutants into water bodies.",
+    "official_url": "https://www.indiacode.nic.in/handle/123456789/1666",
+    "notes": "CPCB and SPCBs monitor water quality; consent required for discharge of effluents."
+  },
+  {
+    "title": "Air (Prevention and Control of Pollution) Act",
+    "year": "1981",
+    "type": "Environmental",
+    "summary": "Provides for prevention, control, and abatement of air pollution, empowers Pollution Control Boards to regulate emissions from industries and vehicles.",
+    "official_url": "https://www.indiacode.nic.in/handle/123456789/1712",
+    "notes": "Air quality standards notified; industries require consent to operate; regulates air pollutants."
+  },
+  {
+    "title": "Biological Diversity Act",
+    "year": "2002",
+    "type": "Environmental/Biodiversity",
+    "summary": "Provides for conservation of biological diversity, sustainable use of its components, fair and equitable sharing of benefits from use of biological resources.",
+    "official_url": "https://www.indiacode.nic.in/handle/123456789/1886",
+    "notes": "National Biodiversity Authority, State Biodiversity Boards, and Biodiversity Management Committees established."
+  },
+  {
+    "title": "Ancient Monuments and Archaeological Sites and Remains Act",
+    "year": "1958",
+    "type": "Heritage/Culture",
+    "summary": "Provides for preservation of ancient monuments, archaeological sites and remains of national importance, regulates construction and mining near protected monuments.",
+    "official_url": "https://www.indiacode.nic.in/handle/123456789/1651",
+    "notes": "Archaeological Survey of India (ASI) protects monuments; 100m prohibited area, 200m regulated area around monuments."
+  },
+  {
+    "title": "Public Liability Insurance Act",
+    "year": "1991",
+    "type": "Environmental/Liability",
+    "summary": "Provides for public liability insurance for damages arising from accidents involving hazardous substances, relief to victims, and establishment of Environment Relief Fund.",
+    "official_url": "https://www.indiacode.nic.in/handle/123456789/1753",
+    "notes": "No-fault liability; immediate relief to victims of industrial accidents involving hazardous substances."
+  },
+  {
+    "title": "National Food Security Act",
+    "year": "2013",
+    "type": "Food Security/Social Welfare",
+    "summary": "Provides for food and nutritional security through targeted public distribution system, covers up to 75% rural and 50% urban population with subsidized food grains.",
+    "official_url": "https://www.indiacode.nic.in/handle/123456789/2084",
+    "notes": "Right to food is legal entitlement; Antyodaya Anna Yojana, Priority and General categories."
+  },
+  {
+    "title": "Street Vendors (Protection of Livelihood and Regulation of Street Vending) Act",
+    "year": "2014",
+    "type": "Urban/Livelihood",
+    "summary": "Protects rights of street vendors, provides for regulation of street vending, formation of Town Vending Committees, issuance of certificates of vending.",
+    "official_url": "https://www.indiacode.nic.in/handle/123456789/2123",
+    "notes": "Recognizes street vending as legitimate livelihood; no eviction without due process."
+  },
+  {
+    "title": "Scheduled Tribes and Other Traditional Forest Dwellers (Recognition of Forest Rights) Act",
+    "year": "2006",
+    "type": "Forest/Tribal Rights",
+    "summary": "Recognizes and vests forest rights and occupation in forest land to forest dwelling Scheduled Tribes and traditional forest dwellers.",
+    "official_url": "https://www.indiacode.nic.in/handle/123456789/1702",
+    "notes": "Commonly known as Forest Rights Act (FRA); recognizes individual and community rights over forest land."
+  },
+  {
+    "title": "Panchayats (Extension to Scheduled Areas) Act",
+    "year": "1996",
+    "type": "Local Governance/Tribal",
+    "summary": "Extends Panchayati Raj provisions to Scheduled Areas with special provisions, empowers Gram Sabhas with control over natural resources, land alienation, and local development.",
+    "official_url": "https://www.indiacode.nic.in/handle/123456789/1779",
+    "notes": "Commonly known as PESA; strengthens tribal self-governance and autonomy in Fifth Schedule Areas."
+  },
+  {
+    "title": "Mahatma Gandhi National Rural Employment Guarantee Act",
+    "year": "2005",
+    "type": "Employment/Social Welfare",
+    "summary": "Provides legal guarantee of 100 days of wage employment per year to rural households whose adult members volunteer to do unskilled manual work.",
+    "official_url": "https://www.indiacode.nic.in/handle/123456789/1704",
+    "notes": "Commonly known as MGNREGA; world's largest employment guarantee program; unemployment allowance if work not provided."
+  },
+  {
+    "title": "Building and Other Construction Workers (Regulation of Employment and Conditions of Service) Act",
+    "year": "1996",
+    "type": "Labour/Construction",
+    "summary": "Regulates employment and conditions of service of building and construction workers, provides for safety, health, welfare measures, and establishment of welfare boards and cess fund.",
+    "official_url": "https://www.indiacode.nic.in/handle/123456789/1780",
+    "notes": "Construction Workers' Welfare Boards collect cess (1-2% of construction cost) for workers' welfare."
+  },
+  {
+    "title": "Inter-State Migrant Workmen (Regulation of Employment and Conditions of Service) Act",
+    "year": "1979",
+    "type": "Labour/Migration",
+    "summary": "Regulates employment of inter-state migrant workmen, provides for registration of establishments, displacement allowance, journey allowance, and conditions of service.",
+    "official_url": "https://www.indiacode.nic.in/handle/123456789/1713",
+    "notes": "Protects rights of migrant workers employed in other states; passbooks, displacement and journey allowance mandatory."
+  },
+  {
+    "title": "Contract Labour (Regulation and Abolition) Act",
+    "year": "1970",
+    "type": "Labour",
+    "summary": "Regulates employment of contract labour, provides for its abolition in certain circumstances, welfare and health measures, and registration of establishments and contractors.",
+    "official_url": "https://www.indiacode.nic.in/handle/123456789/1667",
+    "notes": "Applies to establishments employing 20+ contract workers; contractor licensing and registration mandatory."
+  },
+  {
+    "title": "Factories Act",
+    "year": "1948",
+    "type": "Labour/Industrial Safety",
+    "summary": "Regulates labour in factories, provides for health, safety, welfare measures, working hours, leave, employment of young persons, and hazardous processes.",
+    "official_url": "https://www.indiacode.nic.in/handle/123456789/1685",
+    "notes": "Applies to factories with 10+ workers (with power) or 20+ (without power); factory inspectors enforce compliance."
+  },
+  {
+    "title": "Mines Act",
+    "year": "1952",
+    "type": "Labour/Mining Safety",
+    "summary": "Regulates labour and safety in mines, provides for health and safety measures, employment conditions, hours of work, leave, and prohibits employment of women underground.",
+    "official_url": "https://www.indiacode.nic.in/handle/123456789/1693",
+    "notes": "Directorate General of Mines Safety supervises; stringent safety norms for coal and mineral mines."
+  },
+  {
+    "title": "Plantation Labour Act",
+    "year": "1951",
+    "type": "Labour/Plantation",
+    "summary": "Regulates labour in plantations (tea, coffee, rubber, etc.), provides for welfare, health facilities, housing, medical facilities, education for children of workers.",
+    "official_url": "https://www.indiacode.nic.in/handle/123456789/1686",
+    "notes": "Applies to plantations with 5+ hectares and 15+ workers; crèches, dispensaries, primary schools mandatory."
+  },
+  {
+    "title": "Working Journalists and Other Newspaper Employees (Conditions of Service) Act",
+    "year": "1955",
+    "type": "Labour/Media",
+    "summary": "Regulates conditions of service of working journalists and other newspaper employees, fixation of wages, working hours, leave, gratuity, and provident fund.",
+    "official_url": "https://www.indiacode.nic.in/handle/123456789/1697",
+    "notes": "Wage Board recommendations for journalists; protects editorial independence and job security."
+  },
+  {
+    "title": "Payment of Gratuity Act",
+    "year": "1972",
+    "type": "Labour/Retirement Benefits",
+    "summary": "Provides for payment of gratuity to employees on termination of employment after completion of 5 years of continuous service, covering superannuation, retirement, resignation, death, disablement.",
+    "official_url": "https://www.indiacode.nic.in/handle/123456789/1665",
+    "notes": "Gratuity calculated as 15 days' wages for each year of service; maximum Rs. 20 lakhs (amended)."
+  },
+  {
+    "title": "Equal Remuneration Act",
+    "year": "1976",
+    "type": "Labour/Gender Equality",
+    "summary": "Provides for payment of equal remuneration to men and women workers for same work or work of similar nature, prevents gender discrimination in recruitment and employment.",
+    "official_url": "https://www.indiacode.nic.in/handle/123456789/1668",
+    "notes": "Prohibits wage discrimination on grounds of sex; advisory committees monitor implementation."
+  },
+  {
+    "title": "Child Labour (Prohibition and Regulation) Act",
+    "year": "1986",
+    "type": "Labour/Child Protection",
+    "summary": "Prohibits employment of children below 14 years in hazardous occupations and processes, regulates conditions of work where children are permitted to work.",
+    "official_url": "https://www.indiacode.nic.in/handle/123456789/1724",
+    "notes": "Amended in 2016; complete prohibition of children below 14 except in family businesses; adolescents (14-18) restricted from hazardous work."
+  },
+  {
+    "title": "Bonded Labour System (Abolition) Act",
+    "year": "1976",
+    "type": "Labour/Social Justice",
+    "summary": "Abolishes bonded labour system, frees bonded labourers from obligations to render service, extinguishes debts, and provides for penalties for compelling bonded labour.",
+    "official_url": "https://www.indiacode.nic.in/handle/123456789/1669",
+    "notes": "Bonded labour is abolished and punishable offence; rehabilitation schemes for freed bonded labourers."
+  },
+  {
+    "title": "Unorganised Workers' Social Security Act",
+    "year": "2008",
+    "type": "Labour/Social Security",
+    "summary": "Provides for social security and welfare of unorganised workers, establishes National Social Security Board, formulates schemes for life, disability, health, maternity benefits.",
+    "official_url": "https://www.indiacode.nic.in/handle/123456789/1710",
+    "notes": "Covers workers in unorganised sector (home-based, self-employed, daily wage earners); registration and identity cards."
+  },
+  {
+    "title": "Shops and Establishments Act",
+    "year": "Various (State Acts)",
+    "type": "Labour/Commercial",
+    "summary": "State-level legislation regulating conditions of work and employment in shops, commercial establishments, restaurants, hotels, entertainment places including registration, working hours, wages, leave, and holidays.",
+    "official_url": "https://labour.gov.in/",
+    "notes": "Each state has its own Shops and Establishments Act with variations; registration of establishments mandatory."
+  },
+  {
+    "title": "Code on Wages",
+    "year": "2019",
+    "type": "Labour (New Code)",
+    "summary": "Consolidates laws relating to wages and bonus (Payment of Wages Act, Minimum Wages Act, Payment of Bonus Act, Equal Remuneration Act), universal minimum wage, timely payment.",
+    "official_url": "https://www.indiacode.nic.in/handle/123456789/13218",
+    "notes": "Part of 4 Labour Codes replacing 29 labour laws; yet to be implemented fully as of 2025."
+  },
+  {
+    "title": "Industrial Relations Code",
+    "year": "2020",
+    "type": "Labour (New Code)",
+    "summary": "Consolidates laws relating to trade unions, industrial disputes, standing orders (Trade Unions Act, Industrial Disputes Act, Industrial Employment Act), facilitates ease of doing business.",
+    "official_url": "https://www.indiacode.nic.in/handle/123456789/13314",
+    "notes": "Part of 4 Labour Codes; introduces fixed-term employment, simplifies strike and lockout provisions."
+  },
+  {
+    "title": "Social Security Code",
+    "year": "2020",
+    "type": "Labour (New Code)",
+    "summary": "Consolidates laws relating to social security (EPF, ESI, Gratuity, Maternity Benefit, etc.), extends social security to gig and platform workers, unorganised workers.",
+    "official_url": "https://www.indiacode.nic.in/handle/123456789/13315",
+    "notes": "Part of 4 Labour Codes; universal social security coverage including gig economy workers."
+  },
+  {
+    "title": "Occupational Safety, Health and Working Conditions Code",
+    "year": "2020",
+    "type": "Labour (New Code)",
+    "summary": "Consolidates laws regulating safety, health, working conditions in factories, mines, plantations, contract labour, inter-state migrant workers, dock workers, building workers.",
+    "official_url": "https://www.indiacode.nic.in/handle/123456789/13316",
+    "notes": "Part of 4 Labour Codes; unified definition of 'worker', simplifies compliance, strengthens safety standards."
+  },
+  {
+    "title": "Airports Authority of India Act",
+    "year": "1994",
+    "type": "Aviation/Infrastructure",
+    "summary": "Provides for constitution of Airports Authority of India for management, development, and operation of civil aviation airports and civil enclaves, air traffic services, and aeronautical communication.",
+    "official_url": "https://www.indiacode.nic.in/handle/123456789/1771",
+    "notes": "AAI manages over 130 airports in India; regulatory and operational authority for airport infrastructure."
+  },
+  {
+    "title": "Aircraft Act",
+    "year": "1934",
+    "type": "Aviation",
+    "summary": "Regulates manufacture, possession, use, operation, sale, import and export of aircraft, licensing of pilots and engineers, air safety, and investigation of accidents.",
+    "official_url": "https://www.indiacode.nic.in/handle/123456789/2436",
+    "notes": "Directorate General of Civil Aviation (DGCA) enforces regulations; Civil Aviation Requirements (CAR) issued under this Act."
+  },
+  {
+    "title": "Carriage by Air Act",
+    "year": "1972",
+    "type": "Aviation/Liability",
+    "summary": "Gives effect to Warsaw Convention and related protocols on unification of rules relating to international carriage by air, liability of carriers, documentation, claims, and limitations.",
+    "official_url": "https://www.indiacode.nic.in/handle/123456789/1665",
+    "notes": "Governs liability for death, injury, delay, or loss of baggage in international air travel; limits carrier liability."
+  },
+  {
+    "title": "Railways Act",
+    "year": "1989",
+    "type": "Transport/Railways",
+    "summary": "Consolidates and amends law relating to railways, covers administration, railway property, employees, passenger and goods traffic, safety, accidents, inquiries, and penalties.",
+    "official_url": "https://www.indiacode.nic.in/handle/123456789/1731",
+    "notes": "Railway Claims Tribunal for compensation claims; Railway Protection Force for security; Commissioner of Railway Safety for safety audits."
+  },
+  {
+    "title": "Merchant Shipping Act",
+    "year": "1958",
+    "type": "Maritime/Shipping",
+    "summary": "Regulates registration of ships, survey and certification, manning, safety, prevention of collisions, load lines, carriage of goods and passengers, wreck, salvage, and maritime liens.",
+    "official_url": "https://www.indiacode.nic.in/handle/123456789/1651",
+    "notes": "Directorate General of Shipping administers; Indian flagged vessels; implements IMO conventions."
+  },
+  {
+    "title": "Inland Vessels Act",
+    "year": "2021",
+    "type": "Maritime/Inland Waterways",
+    "summary": "Provides for survey and registration of inland vessels, safety, prevention of pollution from vessels on inland waters, and regulation of inland water transport.",
+    "official_url": "https://www.indiacode.nic.in/handle/123456789/14567",
+    "notes": "Replaces Inland Vessels Act 1917; single-window clearance; promotes inland waterways transport."
+  },
+  {
+    "title": "Major Port Authorities Act",
+    "year": "2021",
+    "type": "Maritime/Ports",
+    "summary": "Provides for regulation, operation, and planning of major ports, constitution of Major Port Authority Boards, professionalization of port governance, and tariff regulation.",
+    "official_url": "https://www.indiacode.nic.in/handle/123456789/14812",
+    "notes": "Replaces Major Port Trusts Act 1963; landlord port model; port authorities have operational and financial autonomy."
+  },
+  {
+    "title": "Coastal Aquaculture Authority Act",
+    "year": "2005",
+    "type": "Environmental/Aquaculture",
+    "summary": "Provides for establishment of Coastal Aquaculture Authority for regulation of coastal aquaculture in coastal areas, environmental protection, and sustainable aquaculture practices.",
+    "official_url": "https://www.indiacode.nic.in/handle/123456789/1701",
+    "notes": "Regulates shrimp and fish farming in coastal areas; environmental clearances mandatory; protects coastal ecosystems."
+  },
+  {
+    "title": "Coastal Regulation Zone Notification (under EPA)",
+    "year": "2019",
+    "type": "Environmental/Coastal",
+    "summary": "Regulates activities in Coastal Regulation Zone, classifies CRZ into categories (CRZ-I to IV), restricts construction and development to protect coastal stretches, marine areas, and ecologically sensitive areas.",
+    "official_url": "https://www.moef.gov.in/",
+    "notes": "CRZ extends up to 500m from High Tide Line; restrictions on construction, sand mining, discharge of pollutants."
+  },
+  {
+    "title": "National Highways Act",
+    "year": "1956",
+    "type": "Infrastructure/Roads",
+    "summary": "Provides for declaration, development, maintenance, and management of national highways, acquisition of land for highway purposes, control of access, and user fees.",
+    "official_url": "https://www.indiacode.nic.in/handle/123456789/1687",
+    "notes": "National Highways Authority of India (NHAI) develops and maintains NHs; BOT and HAM models for construction."
+  },
+  {
+    "title": "National Highways Authority of India Act",
+    "year": "1988",
+    "type": "Infrastructure/Roads",
+    "summary": "Establishes National Highways Authority of India for development, maintenance, and management of national highways and matters connected therewith.",
+    "official_url": "https://www.indiacode.nic.in/handle/123456789/1732",
+    "notes": "NHAI operates under Ministry of Road Transport & Highways; toll collection, PPP projects, Bharatmala project."
+  },
+  {
+    "title": "Metro Railways (Construction of Works) Act",
+    "year": "1978",
+    "type": "Infrastructure/Urban Transport",
+    "summary": "Provides for construction and maintenance of metro railway works, acquisition of land, entry and inspection powers, resolution of disputes affecting construction.",
+    "official_url": "https://www.indiacode.nic.in/handle/123456789/1671",
+    "notes": "Facilitates metro rail construction in cities; expedited land acquisition and dispute resolution."
+  },
+  {
+    "title": "Electricity Act",
+    "year": "2003",
+    "type": "Energy/Power",
+    "summary": "Consolidates laws relating to generation, transmission, distribution, trading, and use of electricity, establishes regulatory commissions, promotes competition, protects consumer interests, and renewable energy.",
+    "official_url": "https://www.indiacode.nic.in/handle/123456789/1890",
+    "notes": "Central and State Electricity Regulatory Commissions; open access; renewable purchase obligations; Appellate Tribunal for Electricity."
+  },
+  {
+    "title": "Petroleum and Natural Gas Regulatory Board Act",
+    "year": "2006",
+    "type": "Energy/Oil & Gas",
+    "summary": "Establishes Petroleum and Natural Gas Regulatory Board to regulate refining, processing, storage, transportation, distribution, marketing of petroleum and natural gas, ensures fair trade and consumer protection.",
+    "official_url": "https://www.indiacode.nic.in/handle/123456789/1705",
+    "notes": "PNGRB grants authorizations for pipelines, city gas distribution; regulates tariffs and access."
+  },
+  {
+    "title": "Atomic Energy Act",
+    "year": "1962",
+    "type": "Energy/Nuclear",
+    "summary": "Provides for development, control, and use of atomic energy for welfare of people, regulation of nuclear materials, radioactive substances, nuclear installations, and safety measures.",
+    "official_url": "https://www.indiacode.nic.in/handle/123456789/1654",
+    "notes": "Atomic Energy Regulatory Board (AERB) ensures safety; government monopoly on nuclear power; civil liability covered by separate act."
+  },
+  {
+    "title": "Civil Liability for Nuclear Damage Act",
+    "year": "2010",
+    "type": "Energy/Nuclear Liability",
+    "summary": "Provides for civil liability for nuclear damage, compensation, establishment of Nuclear Damage Claims Commission, and implementation of international conventions on nuclear liability.",
+    "official_url": "https://www.indiacode.nic.in/handle/123456789/2023",
+    "notes": "Channels liability to nuclear operator; compensation up to Rs. 1500 crores; right of recourse against suppliers."
+  },
+  {
+    "title": "Coal Mines (Special Provisions) Act",
+    "year": "2015",
+    "type": "Energy/Mining",
+    "summary": "Provides for allocation of coal mines and vesting of rights in allottees, transfer of mining leases, continuity of mining operations, and resolution of disputes.",
+    "official_url": "https://www.indiacode.nic.in/handle/123456789/2136",
+    "notes": "Enacted after Supreme Court cancelled coal block allocations; transparent auction process for coal mines."
+  },
+  {
+    "title": "Mines and Minerals (Development and Regulation) Act",
+    "year": "1957",
+    "type": "Mining",
+    "summary": "Regulates development and regulation of mines and minerals, grant of prospecting licenses and mining leases, royalty, dead rent, and conservation of minerals.",
+    "official_url": "https://www.indiacode.nic.in/handle/123456789/1688",
+    "notes": "Amended in 2015 and 2021; auction-based allocation; District Mineral Foundations; National Mineral Exploration Trust."
+  },
+  {
+    "title": "Oilfields (Regulation and Development) Act",
+    "year": "1948",
+    "type": "Energy/Oil & Gas",
+    "summary": "Provides for regulation of oilfields and development of mineral oil resources, grant of licenses and leases, conservation, safety measures, and environmental protection.",
+    "official_url": "https://www.indiacode.nic.in/handle/123456789/1685",
+    "notes": "Directorate General of Hydrocarbons regulates upstream petroleum sector; Production Sharing Contracts (PSC)."
+  },
+  {
+    "title": "New Exploration Licensing Policy (under ORDA)",
+    "year": "Various",
+    "type": "Energy/Oil & Gas Policy",
+    "summary": "Policy framework for grant of exploration and production rights for petroleum and natural gas through competitive bidding, revenue sharing model, and operational freedom to contractors.",
+    "official_url": "https://www.dpe.gov.in/",
+    "notes": "NELP rounds for oil & gas exploration; replaced by Hydrocarbon Exploration and Licensing Policy (HELP) in 2016."
+  },
+  {
+    "title": "Telecom Regulatory Authority of India Act",
+    "year": "1997",
+    "type": "Telecommunications",
+    "summary": "Establishes Telecom Regulatory Authority of India to regulate telecommunication services, tariffs, interconnection, quality of service, and protect consumer interests; establishes TDSAT.",
+    "official_url": "https://www.indiacode.nic.in/handle/123456789/1983",
+    "notes": "TRAI issues regulations on tariffs, spectrum, licensing; TDSAT is appellate tribunal for disputes."
+  },
+  {
+    "title": "Indian Telegraph Act",
+    "year": "1885",
+    "type": "Telecommunications",
+    "summary": "Provides for establishment, maintenance, and working of telegraphs (includes telephones and data communication), licensing, interception powers, and penalties.",
+    "official_url": "https://www.indiacode.nic.in/handle/123456789/2331",
+    "notes": "Department of Telecommunications grants licenses; Section 5 allows government interception; Section 7 for license conditions."
+  },
+  {
+    "title": "Indian Wireless Telegraphy Act",
+    "year": "1933",
+    "type": "Telecommunications/Spectrum",
+    "summary": "Regulates wireless transmission, reception of messages, signals, and licensing of wireless apparatus including radio, mobile phones, and wireless communication equipment.",
+    "official_url": "https://www.indiacode.nic.in/handle/123456789/2435",
+    "notes": "Wireless Planning & Coordination Wing allocates spectrum; licenses for amateur radio, commercial wireless, experimental use."
+  },
+  {
+    "title": "Semiconductor Integrated Circuits Layout-Design Act",
+    "year": "2000",
+    "type": "Intellectual Property/Technology",
+    "summary": "Provides for protection of semiconductor integrated circuits layout-designs, registration, rights of layout-design creators, infringement remedies, and reverse engineering exceptions.",
+    "official_url": "https://www.indiacode.nic.in/handle/123456789/1985",
+    "notes": "Protection for 10 years from date of registration or commercial exploitation; implements TRIPS obligations."
+  },
+  {
+    "title": "Personal Data Protection Bill (Proposed/Digital Personal Data Protection Act)",
+    "year": "2023",
+    "type": "Data Protection/Privacy",
+    "summary": "Provides for processing of digital personal data with consent, rights of data principals, obligations of data fiduciaries, Data Protection Board, cross-border transfer, and penalties for violations.",
+    "official_url": "https://www.meity.gov.in/",
+    "notes": "Digital Personal Data Protection Act 2023 enacted; establishes data protection framework; consent-based processing; Data Protection Board."
+  },
+  {
+    "title": "Indian Space Activities Bill (Proposed/Space Activities Act)",
+    "year": "Proposed",
+    "type": "Space/Technology",
+    "summary": "Proposed legislation to regulate space activities, satellite launches, space tourism, liability for space objects, authorization and supervision of non-governmental entities in space sector.",
+    "official_url": "https://www.isro.gov.in/",
+    "notes": "Expected to enable private sector participation in space; IN-SPACe promotes commercial space activities; draft under consideration."
+  },
+  {
+    "title": "Drone Rules (under Aircraft Act)",
+    "year": "2021",
+    "type": "Aviation/Technology",
+    "summary": "Regulates manufacture, ownership, operation, and transfer of unmanned aircraft systems (drones), classification, registration on Digital Sky platform, permissions, no-permission-no-takeoff (NPNT), and penalties.",
+    "official_url": "https://www.dgca.gov.in/",
+    "notes": "Liberalized drone regime; Nano, Micro, Small, Medium, Large drones; remote pilot licenses; drone corridors for delivery services."
+  },
+  {
+    "title": "Geospatial Information Regulation Bill (Proposed)",
+    "year": "Proposed",
+    "type": "Technology/Mapping",
+    "summary": "Proposed legislation to regulate acquisition, dissemination, publication, and distribution of geospatial information, maps, and imagery in India to prevent misuse and ensure security.",
+    "official_url": "https://dst.gov.in/",
+    "notes": "Controversial draft; concerns about restrictions on mapping services, scientific research; liberalized geospatial data guidelines issued in 2021."
+  },
+  {
+    "title": "DNA Technology (Use and Application) Regulation Act",
+    "year": "2019",
+    "type": "Technology/Forensics",
+    "summary": "Provides for regulation and use of DNA technology for establishing identity of persons, DNA data banks, accreditation of DNA laboratories, privacy protection, and penalties for misuse.",
+    "official_url": "https://www.indiacode.nic.in/handle/123456789/13317",
+    "notes": "Enacted but not yet notified; National and Regional DNA Data Banks; use in criminal investigations, civil matters, identification of missing persons."
+  },
+  {
+    "title": "Public Gambling Act",
+    "year": "1867",
+    "type": "Gambling/Criminal",
+    "summary": "Prohibits keeping or visiting common gaming houses, penalizes public gambling, and provides for closure of gaming houses.",
+    "official_url": "https://www.indiacode.nic.in/handle/123456789/2334",
+    "notes": "States have enacted their own gambling laws; online gambling/betting is grey area; games of skill vs games of chance distinction."
+  },
+  {
+    "title": "Prize Chits and Money Circulation Schemes (Banning) Act",
+    "year": "1978",
+    "type": "Financial/Consumer Protection",
+    "summary": "Bans prize chits and money circulation schemes (pyramid schemes, Ponzi schemes), provides for forfeiture of money and property, and penalizes promoters and participants.",
+    "official_url": "https://www.indiacode.nic.in/handle/123456789/1713",
+    "notes": "Protects against fraudulent investment schemes; SEBI and RBI also regulate investment schemes."
+  },
+  {
+    "title": "Chit Funds Act",
+    "year": "1982",
+    "type": "Financial",
+    "summary": "Regulates chit funds, provides for registration, conduct of chit business, foreman's duties, subscriber's rights, and state government supervision.",
+    "official_url": "https://www.indiacode.nic.in/handle/123456789/1714",
+    "notes": "Traditional savings and credit instrument; state governments regulate; frequent misuse requires strict monitoring."
+  },
+  {
+    "title": "Multi-State Cooperative Societies Act",
+    "year": "2002",
+    "type": "Cooperative",
+    "summary": "Provides for organization and functioning of cooperative societies with objects not confined to one state, incorporation, management, audit, winding up, and dispute resolution.",
+    "official_url": "https://www.indiacode.nic.in/handle/123456789/1887",
+    "notes": "Central Registrar of Cooperative Societies; applies to multi-state cooperatives like IFFCO, KRIBHCO, Amul."
+  },
+  {
+    "title": "Agricultural Produce Market Committee Act (State Acts)",
+    "year": "Various",
+    "type": "Agriculture/Marketing",
+    "summary": "State-level legislation establishing Agricultural Produce Market Committees (APMCs) to regulate marketing of agricultural produce, provide market infrastructure, and protect farmers from exploitation.",
+    "official_url": "https://agricoop.gov.in/",
+    "notes": "APMC mandis for regulated trade; recent reforms allow farmers to sell outside APMC; electronic National Agriculture Market (e-NAM)."
+  },
+  {
+    "title": "Essential Commodities Act",
+    "year": "1955",
+    "type": "Trade/Consumer Protection",
+    "summary": "Provides for control of production, supply, and distribution of essential commodities, regulation of prices, prevention of hoarding and black marketing, and seizure of hoarded commodities.",
+    "official_url": "https://www.indiacode.nic.in/handle/123456789/1697",
+    "notes": "Amended in 2020 to deregulate cereals, pulses, edible oils except in extraordinary circumstances; stock limits imposed during crises."
+  },
+  {
+    "title": "Prevention of Food Adulteration Act (now FSS Act)",
+    "year": "1954",
+    "type": "Food Safety",
+    "summary": "Previously regulated standards of food articles, prevented adulteration, and penalized sale of adulterated food. Now repealed and replaced by Food Safety and Standards Act 2006.",
+    "official_url": "https://www.indiacode.nic.in/handle/123456789/1696",
+    "notes": "Replaced by FSS Act 2006; FSSAI now regulates food safety; PFA was landmark legislation for food standards."
+  },
+  {
+    "title": "Standards of Weights and Measures Act (Legal Metrology Act)",
+    "year": "2009",
+    "type": "Consumer Protection/Metrology",
+    "summary": "Establishes and enforces standards of weights and measures, regulates packaged commodities, compulsory declarations on packages, verification of weighing and measuring instruments.",
+    "official_url": "https://www.indiacode.nic.in/handle/123456789/2012",
+    "notes": "Replaced Standards of Weights and Measures Act 1976; Legal Metrology Department enforces; MRP, net quantity, manufacturer details mandatory."
+  },
+  {
+    "title": "Bureau of Indian Standards Act",
+    "year": "2016",
+    "type": "Standards/Quality",
+    "summary": "Provides for establishment of Bureau of Indian Standards to harmonize national standards, certification marks, quality control orders, standardization, and conformity assessment.",
+    "official_url": "https://www.indiacode.nic.in/handle/123456789/2159",
+    "notes": "Replaces BIS Act 1986; ISI mark (now BIS mark); mandatory certification for specified products; Hallmarking for gold/silver."
+  },
+  {
+    "title": "Weights and Measures (Enforcement) Act (now repealed)",
+    "year": "1985",
+    "type": "Consumer Protection",
+    "summary": "Previously provided for enforcement of standards of weights and measures. Repealed and replaced by Legal Metrology Act 2009.",
+    "official_url": "https://www.indiacode.nic.in/handle/123456789/1723",
+    "notes": "Historical legislation; functions now performed under Legal Metrology Act."
+  },
+  {
+    "title": "Industries (Development and Regulation) Act",
+    "year": "1951",
+    "type": "Industrial/Regulatory",
+    "summary": "Provides for development and regulation of scheduled industries, licensing (now largely abolished), investigation of industries, and powers of central government.",
+    "official_url": "https://www.indiacode.nic.in/handle/123456789/1686",
+    "notes": "Industrial licensing largely abolished post-1991 reforms; applies to strategic and licensing industries; DPIIT administers."
+  },
+  {
+    "title": "Sick Industrial Companies (Special Provisions) Act (SICA) (now repealed)",
+    "year": "1985",
+    "type": "Industrial/Insolvency",
+    "summary": "Previously provided for determination of sick industrial companies, revival and rehabilitation, winding up. Repealed and replaced by Insolvency and Bankruptcy Code 2016.",
+    "official_url": "https://www.indiacode.nic.in/handle/123456789/1723",
+    "notes": "Board for Industrial and Financial Reconstruction (BIFR) established; IBC replaced SICA for comprehensive insolvency resolution."
+  },
+  {
+    "title": "Micro, Small and Medium Enterprises Development Act",
+    "year": "2006",
+    "type": "Industrial/MSME",
+    "summary": "Provides for facilitation of promotion and development of MSMEs, defines classification based on investment, delayed payment provisions, Micro and Small Enterprises Facilitation Councils.",
+    "official_url": "https://www.indiacode.nic.in/handle/123456789/1704",
+    "notes": "MSME classification revised in 2020 based on investment and turnover; delayed payment attracts interest; priority sector lending."
+  },
+  {
+    "title": "Cine Workers and Cinema Theatre Workers Act",
+    "year": "1981",
+    "type": "Labour/Entertainment",
+    "summary": "Regulates conditions of employment of cine workers and cinema theatre workers, welfare measures, registration, identity cards, and social security.",
+    "official_url": "https://www.indiacode.nic.in/handle/123456789/1714",
+    "notes": "Cine Workers Welfare Fund; registration with Labour Department; covers artists, technicians, theatre staff."
+  },
+  {
+    "title": "Beedi and Cigar Workers (Conditions of Employment) Act",
+    "year": "1966",
+    "type": "Labour",
+    "summary": "Regulates employment of workers in beedi and cigar establishments, provides for welfare, health, safety, working hours, leave, and wages.",
+    "official_url": "https://www.indiacode.nic.in/handle/123456789/1660",
+    "notes": "Welfare commissioners; welfare fund; canteens, crèches, medical facilities for beedi workers."
+  },
+  {
+    "title": "Sales of Goods Act",
+    "year": "1930",
+    "type": "Commercial/Contract",
+    "summary": "Defines contract of sale of goods, conditions and warranties, transfer of property, performance, rights of unpaid seller, breach and remedies.",
+    "official_url": "https://www.indiacode.nic.in/handle/123456789/2441",
+    "notes": "Complements Indian Contract Act; sale vs agreement to sell; implied conditions about quality, fitness."
+  },
+  {
+    "title": "Partnership Act",
+    "year": "1932",
+    "type": "Commercial/Partnership",
+    "summary": "Governs partnership firms, defines partnership, partners' rights and duties, registration, dissolution, and settlement of accounts.",
+    "official_url": "https://www.indiacode.nic.in/handle/123456789/2443",
+    "notes": "Unregistered partnerships face restrictions on legal actions; partners' mutual rights and liabilities governed."
+  },
+  {
+    "title": "Limited Liability Partnership Act",
+    "year": "2008",
+    "type": "Corporate/Partnership",
+    "summary": "Provides for formation and regulation of limited liability partnerships (LLPs), combines benefits of partnership and company, separate legal entity, limited liability, and flexibility.",
+    "official_url": "https://www.indiacode.nic.in/handle/123456789/2011",
+    "notes": "LLP registered with MCA; popular for professional services; partners have limited liability like company shareholders."
+  },
+  {
+    "title": "Indian Trusts Act",
+    "year": "1882",
+    "type": "Property/Trusts",
+    "summary": "Defines and regulates trusts, creation, trustees' powers and duties, beneficiaries' rights, liability, and termination of trusts.",
+    "official_url": "https://www.indiacode.nic.in/handle/123456789/1693",
+    "notes": "Private trusts; trustee holds property for benefit of beneficiaries; fiduciary duties of trustees."
+  },
+  {
+    "title": "Public Trusts Act (State Acts)",
+    "year": "Various",
+    "type": "Charitable/Religious Trusts",
+    "summary": "State-level legislation for registration and administration of public trusts, charitable and religious endowments, Charity Commissioner's powers, audit, and inquiry.",
+    "official_url": "https://www.indiacode.nic.in/",
+    "notes": "Each state has public trust legislation (Bombay Public Trusts Act, etc.); regulates temples, churches, mosques, charitable institutions."
+  },
+  {
+    "title": "Societies Registration Act",
+    "year": "1860",
+    "type": "Non-Profit/NGO",
+    "summary": "Provides for registration of literary, scientific, and charitable societies, procedure for incorporation, governing body, membership, and dissolution.",
+    "official_url": "https://www.indiacode.nic.in/bitstream/123456789/2440/1/A1860-21.pdf",
+    "notes": "Common structure for NGOs, clubs, associations; registered with Registrar of Societies; memorandum and rules."
+  },
+  {
+    "title": "Foreign Contribution (Regulation) Act",
+    "year": "2010",
+    "type": "Foreign Funding/NGO",
+    "summary": "Regulates acceptance and utilization of foreign contribution by persons and associations, prohibits foreign contribution for activities detrimental to national interest, registration and compliance requirements.",
+    "official_url": "https://www.indiacode.nic.in/handle/123456789/2024",
+    "notes": "FCRA registration mandatory for receiving foreign funds; annual returns; restrictions on use; Home Ministry regulates."
+  },
+  {
+    "title": "Income Tax Act (Black Money Compliance)",
+    "year": "Various Amendments",
+    "type": "Tax/Compliance",
+    "summary": "Provisions under Income Tax Act for disclosure of undisclosed income, search and seizure, penalties, prosecution for tax evasion, and various compliance schemes.",
+    "official_url": "https://www.incometax.gov.in/",
+    "notes": "Chapter on undisclosed income; prosecution for concealment; Benami law; surveys, searches, assessments."
+  },
+  {
+    "title": "Central Excise Act (now under GST)",
+    "year": "1944",
+    "type": "Tax/Indirect",
+    "summary": "Previously levied and collected excise duty on goods manufactured in India. Largely subsumed under GST regime from July 2017, except petroleum products and a few items.",
+    "official_url": "https://www.indiacode.nic.in/handle/123456789/1675",
+    "notes": "Central Excise replaced by GST for most goods; some items like petrol, diesel still under excise/state VAT."
+  },
+  {
+    "title": "Service Tax (now under GST)",
+    "year": "Finance Act 1994",
+    "type": "Tax/Indirect",
+    "summary": "Previously levied tax on specified services. Subsumed under GST from July 2017, forming part of Goods and Services Tax regime.",
+    "official_url": "https://www.indiacode.nic.in/",
+    "notes": "Service tax replaced by GST; negative list approach in later years; GST now comprehensive for goods and services."
+  },
+  {
+    "title": "Value Added Tax (State VAT) (now under GST)",
+    "year": "Various State Acts",
+    "type": "Tax/Indirect",
+    "summary": "State-level tax on sale of goods within states. Replaced by GST (SGST component) from July 2017 for intra-state supplies.",
+    "official_url": "https://www.indiacode.nic.in/",
+    "notes": "State VAT replaced by SGST; petroleum products still under VAT in many states; GST subsumed multiple indirect taxes."
+  },
+  {
+    "title": "Integrated Goods and Services Tax Act (IGST)",
+    "year": "2017",
+    "type": "Tax/Indirect",
+    "summary": "Levies and collects integrated tax on inter-state supply of goods and services, imports, and specified intra-state supplies, ensuring seamless flow of credit.",
+    "official_url": "https://www.indiacode.nic.in/handle/123456789/2878",
+    "notes": "IGST on inter-state supplies; revenue shared between Centre and States; eliminates cascading effect of taxes."
+  },
+  {
+    "title": "State Goods and Services Tax Act (SGST)",
+    "year": "2017",
+    "type": "Tax/Indirect",
+    "summary": "State-level component of GST for intra-state supply of goods and services, levied and collected by states simultaneously with CGST.",
+    "official_url": "https://www.indiacode.nic.in/",
+    "notes": "Each state has own SGST Act; rate and structure same as CGST; dual GST model with Centre and States."
+  },
+  {
+    "title": "Union Territory Goods and Services Tax Act (UTGST)",
+    "year": "2017",
+    "type": "Tax/Indirect",
+    "summary": "Levies and collects tax on intra-UT supply of goods and services in union territories without legislature, similar structure to SGST.",
+    "official_url": "https://www.indiacode.nic.in/handle/123456789/4840",
+    "notes": "UTGST for UTs without legislature (Andaman, Lakshadweep, etc.); UTs with legislature levy SGST."
+  },
+  {
+    "title": "GST (Compensation to States) Act",
+    "year": "2017",
+    "type": "Tax/Fiscal",
+    "summary": "Provides for compensation to states for loss of revenue on account of implementation of GST for five years, levy of cess on specified goods for compensation fund.",
+    "official_url": "https://www.indiacode.nic.in/handle/123456789/2879",
+    "notes": "Compensation cess on luxury and demerit goods (cars, tobacco, aerated drinks); 14% assured revenue growth; ended in 2022."
+  },
+  {
+    "title": "Wealth Tax Act (now abolished)",
+    "year": "1957",
+    "type": "Tax",
+    "summary": "Previously levied tax on net wealth exceeding specified limits. Abolished from assessment year 2016-17; surcharge on super-rich introduced in income tax.",
+    "official_url": "https://www.indiacode.nic.in/handle/123456789/1688",
+    "notes": "Wealth tax abolished due to high compliance cost and low revenue; assets like property, jewellery, vehicles were taxed."
+  },
+  {
+    "title": "Gift Tax Act (now abolished)",
+    "year": "1958",
+    "type": "Tax",
+    "summary": "Previously levied tax on gifts exceeding certain limits. Abolished in 1998; now gifts taxed as income under Income Tax Act if exceeding specified limits.",
+    "official_url": "https://www.indiacode.nic.in/handle/123456789/1651",
+    "notes": "Gift tax abolished; provisions incorporated in Income Tax Act; gifts above Rs 50,000 taxable as income."
+  },
+  {
+    "title": "Estate Duty Act (abolished)",
+    "year": "1953",
+    "type": "Tax",
+    "summary": "Previously levied duty on property passing on death. Abolished in 1985 due to administrative difficulties and evasion.",
+    "official_url": "https://www.indiacode.nic.in/",
+    "notes": "Estate duty (inheritance tax) abolished; periodic debates on reintroduction for high net worth individuals."
+  },
+  {
+    "title": "Fiscal Responsibility and Budget Management Act",
+    "year": "2003",
+    "type": "Fiscal/Budget",
+    "summary": "Provides for fiscal discipline, reducing fiscal deficit, ensuring inter-generational equity, medium-term fiscal policy, and annual fiscal targets.",
+    "official_url": "https://www.indiacode.nic.in/handle/123456789/1889",
+    "notes": "FRBM targets fiscal deficit, revenue deficit; fiscal responsibility statements with budget; suspended during emergencies."
+  },
+  {
+    "title": "Government Securities Act",
+    "year": "2006",
+    "type": "Financial/Debt",
+    "summary": "Provides for issue and management of government securities, dematerialization, custody, transfer, and regulation of government securities market.",
+    "official_url": "https://www.indiacode.nic.in/handle/123456789/1703",
+    "notes": "RBI manages government debt; G-Secs, T-Bills, State Development Loans; auction-based issuance."
+  },
+  {
+    "title": "Public Debt Act",
+    "year": "1944",
+    "type": "Financial/Debt",
+    "summary": "Provides for discharge of liabilities in respect of public debt, issue of promissory notes, bonds, and securities by Central Government.",
+    "official_url": "https://www.indiacode.nic.in/handle/123456789/1675",
+    "notes": "Governs Centre's borrowings; RBI is debt manager; sovereign guarantee on government securities."
+  },
+  {
+    "title": "Credit Information Companies (Regulation) Act",
+    "year": "2005",
+    "type": "Financial/Credit",
+    "summary": "Provides for regulation of credit information companies, collection and dissemination of credit information, consumer rights, and confidentiality.",
+    "official_url": "https://www.indiacode.nic.in/handle/123456789/1701",
+    "notes": "RBI regulates credit bureaus; CIBIL, Experian, Equifax, CRIF provide credit scores and reports."
+  },
+  {
+    "title": "Factoring Regulation Act",
+    "year": "2011",
+    "type": "Financial/Trade Finance",
+    "summary": "Provides for regulation of factoring business, assignment of receivables, rights and obligations of parties, registration of factors with RBI.",
+    "official_url": "https://www.indiacode.nic.in/handle/123456789/2064",
+    "notes": "Factoring helps MSMEs with working capital; factors purchase receivables; TReDS platform for trade receivables."
+  },
+  {
+    "title": "Securitisation and Reconstruction of Financial Assets and Enforcement of Security Interest Act (SARFAESI)",
+    "year": "2002",
+    "type": "Banking/NPA Recovery",
+    "summary": "Empowers banks and financial institutions to enforce security interest and recover non-performing assets without court intervention, provides for asset reconstruction companies.",
+    "official_url": "https://www.indiacode.nic.in/handle/123456789/1887",
+    "notes": "Banks can take possession and sell mortgaged property; borrower can approach DRT; ARCs purchase distressed assets."
+  },
+  {
+    "title": "Recovery of Debts Due to Banks and Financial Institutions Act",
+    "year": "1993",
+    "type": "Banking/Debt Recovery",
+    "summary": "Provides for establishment of Debt Recovery Tribunals (DRTs) and Debt Recovery Appellate Tribunals for expeditious recovery of debts due to banks and financial institutions.",
+    "official_url": "https://www.indiacode.nic.in/handle/123456789/1769",
+    "notes": "DRTs for recovery of debts above Rs 20 lakhs; appeals to DRAT; expedited adjudication of bank dues."
+  },
+  {
+    "title": "Deposit Insurance and Credit Guarantee Corporation Act",
+    "year": "1961",
+    "type": "Banking/Insurance",
+    "summary": "Establishes Deposit Insurance and Credit Guarantee Corporation to provide insurance of deposits and guarantee of credit facilities, protects depositors.",
+    "official_url": "https://www.indiacode.nic.in/handle/123456789/1653",
+    "notes": "DICGC insures bank deposits up to Rs 5 lakhs per depositor per bank; covers savings, current, FD, RD accounts."
+  },
+  {
+    "title": "Payment and Settlement Systems Act",
+    "year": "2007",
+    "type": "Banking/Payments",
+    "summary": "Regulates and supervises payment systems in India, empowers RBI to authorize, prescribe standards, and oversee payment and settlement systems.",
+    "official_url": "https://www.indiacode.nic.in/handle/123456789/1709",
+    "notes": "RBI regulates UPI, RTGS, NEFT, IMPS, card networks, payment gateways, digital wallets; NPCI operates retail payment systems."
+  },
+  {
+    "title": "Coinage Act",
+    "year": "2011",
+    "type": "Currency",
+    "summary": "Provides for coinage, mint operations, legal tender status of coins, withdrawal of coins, and offences relating to coins.",
+    "official_url": "https://www.indiacode.nic.in/handle/123456789/2063",
+    "notes": "Government of India issues coins; mints at Mumbai, Kolkata, Hyderabad, Noida; coins are legal tender."
+  },
+  {
+    "title": "Foreign Trade (Development and Regulation) Act",
+    "year": "1992",
+    "type": "Trade/Foreign Trade",
+    "summary": "Provides for development and regulation of foreign trade, facilitates imports and exports, and empowers government to prohibit, restrict or regulate foreign trade.",
+    "official_url": "https://www.indiacode.nic.in/handle/123456789/1756",
+    "notes": "DGFT administers; Foreign Trade Policy issued; IEC (Import Export Code); export promotion schemes."
+  },
+  {
+    "title": "Special Economic Zones Act",
+    "year": "2005",
+    "type": "Trade/Economic Zones",
+    "summary": "Provides for establishment, development, and management of Special Economic Zones for promotion of exports, investment, and employment with special fiscal and regulatory regime.",
+    "official_url": "https://www.indiacode.nic.in/handle/123456789/1701",
+    "notes": "SEZ units get tax holidays, duty-free imports; domestic tariff area restrictions; state governments also establish SEZs."
+  },
+  {
+    "title": "Smuggling and Foreign Exchange Manipulators (Forfeiture of Property) Act",
+    "year": "1976",
+    "type": "Criminal/Economic Offences",
+    "summary": "Provides for forfeiture of illegally acquired property of smugglers and foreign exchange manipulators, detention, and confiscation procedures.",
+    "official_url": "https://www.indiacode.nic.in/handle/123456789/1668",
+    "notes": "SAFEMA for forfeiture of properties from smuggling, FEMA violations; competent authority and appellate tribunal."
+  },
+  {
+    "title": "Conservation of Foreign Exchange and Prevention of Smuggling Activities Act",
+    "year": "1974",
+    "type": "Security/Economic Offences",
+    "summary": "Provides for preventive detention to conserve foreign exchange and prevent smuggling activities, detention orders, grounds, representation, and advisory boards.",
+    "official_url": "https://www.indiacode.nic.in/handle/123456789/1666",
+    "notes": "COFEPOSA allows detention up to 1 year (extendable); advisory board review; used for serious economic offences."
+  },
+  {
+    "title": "National Security Act",
+    "year": "1980",
+    "type": "Security/Preventive Detention",
+    "summary": "Provides for preventive detention in certain cases to maintain public order, security of India, maintenance of essential supplies and services, detention procedures, and safeguards.",
+    "official_url": "https://www.indiacode.nic.in/handle/123456789/1711",
+    "notes": "NSA detention up to 12 months; used against threats to security, public order; controversial for alleged misuse."
+  },
+  {
+    "title": "Maintenance of Internal Security Act (MISA) (repealed)",
+    "year": "1971",
+    "type": "Security/Preventive Detention",
+    "summary": "Previously provided for preventive detention during emergency. Repealed in 1978 after Emergency period ended; widely criticized for human rights violations.",
+    "official_url": "https://www.indiacode.nic.in/",
+    "notes": "MISA during Emergency (1975-77); thousands detained; repealed post-Emergency; dark chapter in Indian democracy."
+  },
+  {
+    "title": "Terrorist and Disruptive Activities (Prevention) Act (TADA) (lapsed)",
+    "year": "1985",
+    "type": "Security/Anti-Terrorism",
+    "summary": "Previously provided for prevention and control of terrorist and disruptive activities, special courts, confessions to police. Lapsed in 1995; criticized for misuse.",
+    "official_url": "https://www.indiacode.nic.in/",
+    "notes": "TADA allowed confession to police; designated courts; lapsed after controversy over misuse; succeeded by POTA (also lapsed)."
+  },
+  {
+    "title": "Prevention of Terrorism Act (POTA) (repealed)",
+    "year": "2002",
+    "type": "Security/Anti-Terrorism",
+    "summary": "Previously provided for prevention of terrorism, bail restrictions, confessions, special courts. Repealed in 2004; criticized for misuse and civil liberties violations.",
+    "official_url": "https://www.indiacode.nic.in/",
+    "notes": "POTA enacted post-9/11; controversial provisions; repealed by UPA government in 2004; UAPA amendments strengthened instead."
+  },
+  {
+    "title": "Armed Forces (Special Powers) Act",
+    "year": "1958",
+    "type": "Security/Military",
+    "summary": "Provides special powers to armed forces in disturbed areas to maintain public order, arrest without warrant, use force, search without warrant, and immunity from prosecution.",
+    "official_url": "https://www.indiacode.nic.in/handle/123456789/1651",
+    "notes": "AFSPA in Jammu & Kashmir, Northeast states; Governor declares 'disturbed area'; controversial for alleged human rights violations; immunity provisions."
+  },
+  {
+    "title": "Armed Forces Tribunal Act",
+    "year": "2007",
+    "type": "Military/Justice",
+    "summary": "Establishes Armed Forces Tribunal for adjudication of disputes and complaints relating to service matters of armed forces personnel, excluding war operations.",
+    "official_url": "https://www.indiacode.nic.in/handle/123456789/1709",
+    "notes": "AFT benches across India; replaces High Court jurisdiction over service matters; appeals to Supreme Court."
+  },
+  {
+    "title": "Army Act",
+    "year": "1950",
+    "type": "Military",
+    "summary": "Governs discipline, conduct, administration of Indian Army, court martial proceedings, offences, punishments, and appeals.",
+    "official_url": "https://www.indiacode.nic.in/handle/123456789/1685",
+    "notes": "Army Act for discipline; court martial (General, District, Summary); Army Rules; applies to army personnel."
+  },
+  {
+    "title": "Navy Act",
+    "year": "1957",
+    "type": "Military",
+    "summary": "Governs discipline, conduct, administration of Indian Navy, court martial proceedings, offences, punishments, and appeals.",
+    "official_url": "https://www.indiacode.nic.in/handle/123456789/1688",
+    "notes": "Navy Act for naval discipline; similar structure to Army Act; court martial for offences."
+  },
+  {
+    "title": "Air Force Act",
+    "year": "1950",
+    "type": "Military",
+    "summary": "Governs discipline, conduct, administration of Indian Air Force, court martial proceedings, offences, punishments, and appeals.",
+    "official_url": "https://www.indiacode.nic.in/handle/123456789/1685",
+    "notes": "Air Force Act for IAF discipline; court martial system; uniform code of military justice across services."
+  },
+  {
+    "title": "Coast Guard Act",
+    "year": "1978",
+    "type": "Military/Maritime Security",
+    "summary": "Provides for constitution and regulation of Indian Coast Guard for ensuring maritime security, search and rescue, enforcement of maritime laws.",
+    "official_url": "https://www.indiacode.nic.in/handle/123456789/1671",
+    "notes": "Coast Guard under Defence Ministry; EEZ protection, anti-smuggling, fisheries protection, pollution response."
+  },
+  {
+    "title": "National Investigation Agency Act",
+    "year": "2008",
+    "type": "Security/Investigation",
+    "summary": "Establishes National Investigation Agency for investigation and prosecution of offences affecting sovereignty, security, integrity of India, terrorism, bomb blasts, counterfeit currency.",
+    "official_url": "https://www.indiacode.nic.in/handle/123456789/2011",
+    "notes": "NIA is central counter-terrorism agency; special courts; can investigate across states; strengthened post-26/11 Mumbai attacks."
+  },
+  {
+    "title": "Central Bureau of Investigation Act (DSPE Act)",
+    "year": "1946",
+    "type": "Investigation",
+    "summary": "Delhi Special Police Establishment Act provides statutory basis for CBI, empowers investigation of corruption cases, multi-state crimes, and special crimes on request.",
+    "official_url": "https://www.indiacode.nic.in/handle/123456789/2249",
+    "notes": "CBI under DSPE Act; investigates corruption, economic offences, special crimes; state consent required for investigation in state."
+  },
+  {
+    "title": "Commissions of Inquiry Act",
+    "year": "1952",
+    "type": "Investigation/Inquiry",
+    "summary": "Empowers Central and State Governments to appoint commissions of inquiry for inquiring into definite matters of public importance, procedure, powers, and contempt.",
+    "official_url": "https://www.indiacode.nic.in/handle/123456789/1693",
+    "notes": "Commissions have powers of civil court; summon witnesses, examine documents; recommendations not binding but influential."
+  },
+  {
+    "title": "Identification of Prisoners Act",
+    "year": "1920",
+    "type": "Criminal/Investigation",
+    "summary": "Empowers taking measurements and photographs of convicted prisoners and persons arrested for specific offences for identification purposes and investigation.",
+    "official_url": "https://www.indiacode.nic.in/handle/123456789/2429",
+    "notes": "Fingerprints, photographs, biometrics; National Crime Records Bureau maintains databases; recently expanded to include all arrestees."
+  },
+  {
+    "title": "Prisoners Act",
+    "year": "1900",
+    "type": "Prison/Correctional",
+    "summary": "Provides for treatment and regulation of prisoners, classification, accommodation, diet, clothing, medical care, and discharge.",
+    "official_url": "https://www.indiacode.nic.in/handle/123456789/2348",
+    "notes": "Prison administration is state subject; model prison manual; prison reforms ongoing; undertrials constitute majority."
+  },
+  {
+    "title": "Transfer of Prisoners Act",
+    "year": "1950",
+    "type": "Prison",
+    "summary": "Provides for transfer of prisoners from one state to another for trial, custody, or other purposes, procedure, and safeguards.",
+    "official_url": "https://www.indiacode.nic.in/handle/123456789/1685",
+    "notes": "Interstate transfer of prisoners; consent of receiving state; transfer of convicted prisoners for serving sentence."
+  },
+  {
+    "title": "Probation of Offenders Act",
+    "year": "1958",
+    "type": "Criminal/Rehabilitation",
+    "summary": "Provides for release of offenders on probation or after admonition instead of sentencing, conditions of probation, supervision, and rehabilitation.",
+    "official_url": "https://www.indiacode.nic.in/handle/123456789/1651",
+    "notes": "First-time offenders, young offenders; probation officers supervise; focus on reformation over punishment."
+  },
+  {
+    "title": "Repatriation of Prisoners Act",
+    "year": "2003",
+    "type": "Prison/International",
+    "summary": "Provides for transfer of prisoners from foreign countries to India and vice versa to serve remainder of sentence in home country based on bilateral agreements.",
+    "official_url": "https://www.indiacode.nic.in/handle/123456789/1889",
+    "notes": "Prisoner transfer treaties with multiple countries; consent of prisoner and both governments required; humanitarian grounds."
+  }
+]
